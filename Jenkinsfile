@@ -6,7 +6,7 @@ pipeline {
         stage('Build') {
             steps {
                 echo 'Building application...'
-                bat 'python app.py'
+                "C:\Users\deepa\AppData\Local\Programs\Python\Python310\python.exe" app.py
             }
         }
 
